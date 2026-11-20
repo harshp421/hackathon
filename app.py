@@ -1204,6 +1204,8 @@ if contract:
                 display_data = risk_data if show_all else risk_data[:4]
 
                 import pandas as pd
+import utils.transport
+import utils.session
                 df_risk = pd.DataFrame(display_data)
                 df_risk = df_risk.rename(columns={
                     "delivery_id": "Delivery ID",
